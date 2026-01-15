@@ -14,12 +14,14 @@ docker compose up --build
 ```
 
 Then open:
-- Frontend: http://localhost:5173
-- API Docs: http://localhost:8000/docs
+
+- Frontend: <http://localhost:5173>
+- API Docs: <http://localhost:8000/docs>
 
 ### Option 2: Manual Setup (Windows)
 
 #### Backend Setup
+
 ```bash
 cd backend
 python -m venv venv
@@ -29,6 +31,7 @@ uvicorn app.main:app --reload --port 8000
 ```
 
 #### Frontend Setup
+
 ```bash
 cd frontend
 npm install
@@ -36,13 +39,14 @@ npm run dev
 ```
 
 Or use the provided scripts:
+
 ```powershell
 .\scripts\dev_all.ps1
 ```
 
 ## 📂 Project Structure
 
-```
+```bash
 project-root/
 ├── backend/
 │   ├── app/
@@ -64,12 +68,14 @@ project-root/
 ## 🔬 Features
 
 ### Transition Matrix Page
+
 - Select basis vectors (presets or custom)
 - View transition matrix as heatmap
 - Interactive MDS scatter plots
 - Comparison table with predictions vs ground truth
 
 ### HITL Hyperplane Page
+
 - Interactive 2D line editor
 - Drag endpoints to define separation line
 - Real-time 5D hyperplane computation

@@ -1,0 +1,2 @@
+Follow all instructions provided in file `PROMT.md` in this project. Make a step-by-step implementation plan based on these instructions provided in file `PROMT.md`. Create a new file called `AGENTS.md` in a new folder called `AGENTS`, in which you store this detailed step-by-step implementation plan. This implementation plan is intended for a coding agent.
+Avoid writing any code yourself; instead, create the implementation plan and decompose it into numerous detailed tasks.
